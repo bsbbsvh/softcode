@@ -1,0 +1,11 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.mahmud.coderunner">
+
+    <application
+        android:name=".Main"
+        android:label="كود رنر"
+        android:icon="@mipmap/ic_launcher"
+        android:theme="@style/Theme.MahmudApp">
+    </application>
+
+</manifest>
