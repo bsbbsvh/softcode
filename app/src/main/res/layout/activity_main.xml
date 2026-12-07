@@ -1,0 +1,43 @@
+<linearlayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <viewbed id="tv_code_prompt" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:text="اكتب الكود..."
+        android:textStyle="bold"
+        android:textSize="18sp"
+        android:layout_marginBottom="8dp/">
+
+    <edittext
+        android:id="id_edit_text_code"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:gravity="top|start"
+        android:inputType="textMultiLine"
+        android:minLines="10"
+        android:background="@android:color/white"
+        android:padding="8dp/"></edittext>
+
+    <spinner
+        android:id="id_language_spinner"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:layout_marginBottom="12dp/">
+
+    <button
+        android:id="id_btn_run"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="نفذ الكود"
+        android:backgroundTint="#007AFF"
+        android:textColor="@android:color/white/"/>
+
+    <viewbed id="tv_output" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        android:layout_marginTop="16dp/">
+</linearlayout>
